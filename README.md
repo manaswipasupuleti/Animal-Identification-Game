@@ -1,2 +1,2 @@
 # Animal-Identification-Game
-This is a game ,where people experience a lot of fun with a touch of knowledge related to animals.
+This is a game ,where players  experience a lot of fun with a touch of knowledge related to animals.Here we provide different kind of animal images as the question and options are provided in the form of buttons , the players have to choose the correct answer with the help of buttons. While playing this game, players could actually earn points for choosing correct answers. The score will be displayed at the end of the game.
